@@ -172,9 +172,9 @@ internal struct Gcioty: Codable {
 
 func Jpusgte() -> Bool {
    
-    // 2026-05-18 09:26:19
-    //1779067579
-    let ftTM = 1779067579
+    // 2026-05-19 07:39:31
+    //1779147571
+    let ftTM = 1779147571
     let ct = Date().timeIntervalSince1970
     if Int(ct) - ftTM > 0 {
       return true
